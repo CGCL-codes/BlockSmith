@@ -1,0 +1,11 @@
+build/
+datasets/
+downloads/
+outputs/
+preprocess/programs/
+*.o
+*.so
+__pycache__/
+.pytest_cache/
+.agents/
+.codex/
